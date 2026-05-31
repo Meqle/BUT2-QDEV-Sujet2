@@ -1,6 +1,5 @@
 package gestionincidents.service;
 
-import gestionincidents.IncidentService;
 import gestionincidents.dao.TicketDao;
 import gestionincidents.dao.TicketDaoMemory;
 import gestionincidents.model.Statut;
@@ -8,8 +7,6 @@ import gestionincidents.model.Ticket;
 import gestionincidents.model.Utilisateur;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-
-import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 

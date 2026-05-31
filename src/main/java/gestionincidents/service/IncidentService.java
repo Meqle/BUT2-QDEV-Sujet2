@@ -1,4 +1,4 @@
-package gestionincidents;
+package gestionincidents.service;
 
 import gestionincidents.dao.TicketDao;
 import gestionincidents.model.Ticket;

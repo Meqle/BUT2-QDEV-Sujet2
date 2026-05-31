@@ -11,7 +11,7 @@ public class Ticket {
         this.id = id;
         this.titre = titre;
         this.description = description;
-        this.statut = statut.NOUVEAU;
+        this.statut = Statut.NOUVEAU;
         this.createur = createur;
     }
 
